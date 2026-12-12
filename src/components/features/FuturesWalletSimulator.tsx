@@ -628,8 +628,8 @@ export default function FuturesWalletSimulator({ livePrices, currency, usdInrRat
 
                     {account.positions.length === 0 ? (
                         <div className="h-48 flex flex-col items-center justify-center text-center">
-                            <div className="text-bs-text-primary/15 text-xs font-mono mb-1">No open positions</div>
-                            <div className="text-bs-text-primary/10 text-[10px] font-mono">
+                            <div className="text-bs-text-mute text-xs font-mono mb-1">No open positions</div>
+                            <div className="text-bs-text-mute text-[10px] font-mono">
                                 Open a Cross or Isolated position to begin
                             </div>
                         </div>
@@ -808,7 +808,7 @@ export default function FuturesWalletSimulator({ livePrices, currency, usdInrRat
                     <span className="text-[9px] font-mono text-bs-text-mute">— every balance change, newest first</span>
                 </div>
                 {account.ledger.length === 0 ? (
-                    <div className="h-16 flex items-center justify-center text-bs-text-primary/15 text-xs font-mono">
+                    <div className="h-16 flex items-center justify-center text-bs-text-mute text-xs font-mono">
                         No activity yet — open a position to see fees, PnL and margin flows here
                     </div>
                 ) : (

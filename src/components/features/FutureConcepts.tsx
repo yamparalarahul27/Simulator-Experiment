@@ -37,14 +37,14 @@ export default function FutureConcepts({ currency, usdInrRate }: FutureConceptsP
     return (
         <div className="space-y-4">
             {/* Section Navigation */}
-            <div className="flex items-center gap-1 rounded-xl border border-bs-border bg-bs-card-fg p-1">
+            <div className="flex items-center gap-1 overflow-x-auto rounded-xl border border-bs-border bg-bs-card-fg p-1">
                 {sections.map(({ id, label, enabled }) => (
                     <button
                         key={id}
                         onClick={() => enabled && setActiveSection(id)}
                         disabled={!enabled}
                         className={cn(
-                            'rounded-lg border px-4 py-2 text-xs font-medium',
+                            'shrink-0 whitespace-nowrap rounded-lg border px-4 py-2 text-xs font-medium',
                             activeSection === id
                                 ? 'border-bs-border bg-bs-card text-bs-text-primary'
                                 : enabled
