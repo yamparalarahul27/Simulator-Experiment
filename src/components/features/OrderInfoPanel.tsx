@@ -131,7 +131,7 @@ export default function OrderInfoPanel({ orderType, side, currency, embedded = f
                     </div>
                     <p className="mt-1 text-xs leading-snug text-bs-text-secondary">{info.plain}</p>
                 </div>
-                <div className="grid gap-2 text-sm leading-relaxed md:grid-cols-2">
+                <div className="grid gap-2 text-xs leading-relaxed md:grid-cols-2">
                     <div className="rounded-md border border-bs-brand-tertiary/20 bg-bs-brand-tertiary/8 p-2 md:col-span-2">
                         <div className="mb-2 text-[10px] font-semibold uppercase tracking-wide text-bs-brand">Case path</div>
                         <div className="grid gap-2 sm:grid-cols-3">

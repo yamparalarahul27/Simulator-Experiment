@@ -201,7 +201,7 @@ export default function SpotConcepts({ trade, currency, usdInrRate, controlPanel
     return (
         <div className="flex h-full min-h-0 flex-col gap-2.5">
             {/* ─── Token Selector Bar ──────────── */}
-            <div className="z-10 flex shrink-0 flex-col gap-2 rounded-xl border border-bs-border bg-bs-card px-3 py-2 lg:flex-row lg:items-center lg:justify-between">
+            <div className="z-10 flex shrink-0 flex-col gap-2 rounded-xl border border-bs-border bg-bs-card px-3 py-2 md:flex-row md:items-center md:justify-between">
                 <div className="flex min-w-0 flex-wrap items-center gap-x-4 gap-y-2">
                     {/* Pair selector */}
                     <div className="relative" ref={dropdownRef}>
@@ -312,9 +312,9 @@ export default function SpotConcepts({ trade, currency, usdInrRate, controlPanel
             {/* ─── Panel Content ──────────────────────────────── */}
             <div className="flex min-h-0 flex-1 flex-col gap-2.5">
                     {/* ── Main row: Order Form + Order Flow + Trade Summary ── */}
-                    <div className="grid min-h-0 flex-1 grid-cols-1 gap-2.5 xl:grid-cols-[340px_minmax(0,1fr)_300px]">
+                    <div className="grid min-h-0 flex-1 grid-cols-1 gap-2.5 max-xl:flex-none xl:grid-cols-[340px_minmax(0,1fr)_300px]">
                         <div className="flex min-h-[360px] w-full flex-col overflow-hidden rounded-2xl border border-bs-border bg-bs-card p-3 xl:min-h-0">
-                            <p className="mb-2.5 text-xs font-mono font-semibold uppercase tracking-wide text-bs-text-secondary">Order Form</p>
+                            <p className="mb-2.5 flex min-h-6 items-center text-xs font-mono font-semibold uppercase tracking-wide text-bs-text-secondary">Order Form</p>
                             <SpotOrderForm
                                 pair={selectedPair}
                                 currentPrice={currentPrice.price}
@@ -342,7 +342,7 @@ export default function SpotConcepts({ trade, currency, usdInrRate, controlPanel
                         </div>
 
                         <div className="flex min-h-[220px] min-w-0 flex-col overflow-hidden rounded-2xl border border-bs-border bg-bs-card p-3 xl:min-h-0">
-                            <div className="mb-2.5 flex items-center justify-between gap-2">
+                            <div className="mb-2.5 flex min-h-6 items-center justify-between gap-2">
                                 <p className="text-xs font-mono font-semibold uppercase tracking-wide text-bs-text-secondary">Trade Summary</p>
                                 {simSnapshot && (
                                     <span className="rounded border border-bs-border bg-bs-card-fg px-1.5 py-0.5 text-[9px] font-semibold uppercase text-bs-text-mute">
@@ -358,7 +358,7 @@ export default function SpotConcepts({ trade, currency, usdInrRate, controlPanel
                                 />
                                 {!simSnapshot && (
                                     <div className="flex h-full min-h-[160px] items-center justify-center">
-                                        <div className="text-center text-[9px] font-mono leading-relaxed text-bs-text-primary/15">
+                                        <div className="text-center text-[11px] font-mono leading-relaxed text-bs-text-mute">
                                             Run Simulation to see summary
                                         </div>
                                     </div>
@@ -386,7 +386,7 @@ export default function SpotConcepts({ trade, currency, usdInrRate, controlPanel
 
                         {!simSnapshot && (
                             <div className="flex h-12 items-center justify-center">
-                                <div className="text-center text-[9px] font-mono leading-relaxed text-bs-text-primary/15">
+                                <div className="text-center text-[11px] font-mono leading-relaxed text-bs-text-mute">
                                     Run Simulation to start price scale
                                 </div>
                             </div>
@@ -402,7 +402,7 @@ export default function SpotConcepts({ trade, currency, usdInrRate, controlPanel
                                     <div className="absolute left-0 right-0 top-1/2 h-0.5 -translate-y-1/2 bg-bs-card-fg" />
 
                                     <div
-                                        className="absolute top-1 h-8 w-px -translate-x-1/2 bg-white/30"
+                                        className="absolute top-1 h-8 w-px -translate-x-1/2 bg-bs-text-primary/30"
                                         style={{ left: `${priceToPercent(simSnapshot.entryPrice)}%` }}
                                     >
                                         <span className="absolute left-1 top-0 text-[8px] font-mono text-bs-text-mute">entry</span>

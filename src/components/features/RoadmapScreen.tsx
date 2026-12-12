@@ -55,7 +55,7 @@ export default function RoadmapScreen() {
                                 <li key={item} className="flex items-start gap-3">
                                     <span
                                         className={cn(
-                                            'mt-2 size-1.5 rounded-full',
+                                            'mt-2 size-1.5 shrink-0 rounded-full',
                                             phase.status === 'done' && 'bg-bs-success',
                                             phase.status === 'next' && 'bg-bs-brand-rust',
                                             phase.status === 'future' && 'bg-bs-text-mute'

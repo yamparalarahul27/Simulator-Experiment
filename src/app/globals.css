@@ -221,6 +221,9 @@
   --color-bs-brand: var(--bs-brand);
   --color-bs-brand-secondary: var(--bs-brand-secondary);
   --color-bs-brand-tertiary: var(--bs-brand-tertiary);
+  --color-bs-brand-rust: var(--bs-brand-rust);
+  --color-bs-brand-ts: var(--bs-brand-ts);
+  --color-bs-bg-primary: var(--bs-bg-primary);
   --color-bs-success: var(--bs-success);
   --color-bs-error: var(--bs-error);
   --color-bs-border-subtle: var(--bs-border-subtle);

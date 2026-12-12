@@ -274,7 +274,7 @@ export default function NettingSimulator({ livePrices, currency, usdInrRate }: P
                         <span className="text-label-12 text-bs-text-tertiary uppercase tracking-wider">Orders ({orders.length})</span>
                         {orders.length === 0 ? (
                             <div className="h-24 flex items-center justify-center text-center">
-                                <div className="text-bs-text-primary/15 text-xs font-mono">Add orders or pick a quick scenario →</div>
+                                <div className="text-bs-text-mute text-xs font-mono">Add orders or pick a quick scenario →</div>
                             </div>
                         ) : (
                             <div className="mt-2 space-y-1">
